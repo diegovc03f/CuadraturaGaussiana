@@ -1,0 +1,29 @@
+site_name: FS-0432 Cuadratura Gaussiana
+site_author: Diego Vermeer Cubero
+
+theme:
+  name: material
+  features:
+    - content.math
+
+plugins:
+  - search
+  - mkdocstrings:
+      default_handler: python
+
+markdown_extensions:
+  - admonition
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+
+extra_javascript:
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Introducción: index.md
+  - Explicación del método: explanation.md
+  - Ejemplo de uso: tutorials.md
+  - Funciones utilizadas: reference.md
+
